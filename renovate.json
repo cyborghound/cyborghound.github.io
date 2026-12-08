@@ -12,6 +12,11 @@
     {
       "matchUpdateTypes": ["patch", "minor"],
       "automerge": true
+    },
+    {
+      "description": "jekyll-theme-chirpy 7.x requires Ruby ~> 3.1",
+      "matchDepNames": ["ruby"],
+      "allowedVersions": "< 4"
     }
   ],
   "github-actions": {
